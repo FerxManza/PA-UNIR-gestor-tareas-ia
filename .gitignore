@@ -1,0 +1,38 @@
+# Entornos virtuales y Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secretos y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+credentials.json
+
+# Documentación local de enunciados UNIR
+docs/entregable_*.md
+docs/gu_a_*.md
+
+# Datos locales, bases de datos, vectores y entregables
+tasks.json
+*.db
+*.sqlite3
+chroma_db/
+*.zip
+
+# Sistema e IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

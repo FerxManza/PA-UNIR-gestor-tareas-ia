@@ -1,0 +1,31 @@
+[project]
+name = "gestor-tareas-ia"
+version = "0.1.0"
+description = "Gestor inteligente de tareas con FastAPI, IA generativa, SQLModel, LangChain, RAG y Docker (UNIR + DKS)"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+authors = [
+    { name = "Fernando Román Aguilera" },
+]
+dependencies = [
+    "fastapi[standard]>=0.115.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.0",
+    "pytest>=8.3.0",
+    "ruff>=0.9.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
